@@ -1,6 +1,8 @@
 Ex. No. - SIMULATION ANALYSIS ON SLIDER
 CRANK MECHANISM
+
 DATE: 30-11-2026
+
 AIM:
 
 To determine & simulate the displacement & velocity analysis for the given
